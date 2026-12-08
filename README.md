@@ -36,3 +36,5 @@ To test this Lambda handler locally using `pytest` or the AWS SAM CLI:
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
+   
