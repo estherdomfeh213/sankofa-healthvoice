@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# AWS
+.aws/
+*.pem
+
+# OS
+.DS_Store
