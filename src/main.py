@@ -34,7 +34,6 @@ def lambda_handler(event, context):
 def scan_all_items():
     """
     Paginated DynamoDB scan — handles tables larger than 1MB correctly.
-    A plain scan() silently returns only the first page.
     """
     items = []
     kwargs = {"TableName": TABLE_NAME}
