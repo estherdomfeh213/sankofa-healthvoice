@@ -29,6 +29,12 @@ This repository contains the **serverless backend** that powers the platform.
 3. **Data Export (`GET /admin/export`)**
    - Generates and streams a CSV file of all complaints for offline reporting and hospital record-keeping.
 
+## ScreenShots
+![Admin Dashboard](assets/frontend-patient.PNG)
+![Admin Dashboard](assets/admin-login.PNG)
+![Admin Dashboard](assets/dashboard3.jpg)
+
+
 ## Running Locally
 
 To test this Lambda handler locally using `pytest` or the AWS SAM CLI:
