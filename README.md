@@ -28,11 +28,18 @@ This repository contains the **serverless backend** that powers the platform.
 
 3. **Data Export (`GET /admin/export`)**
    - Generates and streams a CSV file of all complaints for offline reporting and hospital record-keeping.
+   
+## Screenshots
 
-## ScreenShots
-![Admin Dashboard](assets/frontend-patient.PNG)
-![Admin Dashboard](assets/admin-login.PNG)
-![Admin Dashboard](assets/dashboard3.jpg)
+| Patient Portal | Admin Login |
+| :---: | :---: |
+| ![Patient feedback web portal](assets/frontend-patient.PNG) | ![Admin login screen](assets/admin-login.PNG) |
+
+### Admin Dashboard
+| View 1 | View 2 | View 3 |
+| :---: | :---: | :---: |
+| ![Dashboard 1](assets/dashboard1.jpg) | ![Dashboard 2](assets/dashboard2.jpg) | ![Dashboard 3](assets/dashboard3.jpg) |
+
 
 
 ## Running Locally
